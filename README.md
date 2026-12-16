@@ -1,6 +1,6 @@
 # Hakim Samaï — Portfolio Cybersécurité
 
-Analyste **Cyberdéfense & GRC** junior. Deux volets complémentaires : la **défense opérationnelle** (surveillance, détection, réponse aux menaces) et la **gouvernance des risques** (analyse, conformité, documentation).
+Consultant / Analyste **Cyberdéfense & GRC** junior. Deux volets complémentaires : la **défense opérationnelle** (surveillance, détection, réponse aux menaces) et la **gouvernance des risques** (analyse, conformité, documentation).
 
 ---
 
