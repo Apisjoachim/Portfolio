@@ -96,7 +96,7 @@ Sécurisation d'un **SMSI** (Système de Management de la Sécurité de l'Inform
 
 Développement d'un jeu Android où un constructeur explore le cerveau d'un adolescent TDAH et construit des « autoroutes » pour relier des zones qui communiquent mal.
 
-![Neuro-Architects — ADHD Game](images/Neuro-Architecs.png)
+![Neuro-Architects — ADHD Game](images/Neuro-Architects.png)
 
 ---
 
