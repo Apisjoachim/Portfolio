@@ -62,8 +62,8 @@ Ce projet couvre directement les **deux volets du profil** : la défense opérat
 
 
 <img src="images/samaritan-accueil.png" alt="Samaritan — accueil" width="450">
-![Samaritan — pare-feu](images/samaritan-parefeu.png)
-![Samaritan — surveillance](images/samaritan-surveillance.png)
+<img src="images/samaritan-parefeu.png" alt="Samaritan — pare-feu" width="450">
+<img src="images/samaritan-surveillance.png" alt="Samaritan — surveillance" width="450">
 
 ### Investigation & analyse
 
