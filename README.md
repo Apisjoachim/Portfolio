@@ -61,7 +61,7 @@ Ce projet couvre directement les **deux volets du profil** : la défense opérat
 - Journal des événements.
 
 
-<img src="images/samaritan-accueil.png" alt="Samaritan — accueil" width="300"> <img src="images/samaritan-parefeu.png" alt="Samaritan — pare-feu" width="300"> <img src="images/samaritan-surveillance.png" alt="Samaritan — surveillance" width="300">
+<img src="images/samaritan-accueil.png" alt="Samaritan — accueil" width="250">   <img src="images/samaritan-parefeu.png" alt="Samaritan — pare-feu" width="250">   <img src="images/samaritan-surveillance.png" alt="Samaritan — surveillance" width="250">
 
 ### Investigation & analyse
 
